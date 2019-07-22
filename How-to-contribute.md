@@ -13,6 +13,8 @@ To start contributing, clone the repo and checkout develop branch.
 
 ``git checkout develop``
 
+Follow [our](https://github.com/tesco-vsm/vsm_app/wiki/Branching-and-merging-strategy) branching and merging strategy to add new features.
+
 Build the image of our application (You might need sudo).
 
 ``docker-compose build``
