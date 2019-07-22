@@ -25,7 +25,7 @@ Now spin up the services using following. Use ``-d`` for detached mode.
 
 Since our application is containerized and running inside containers all commands of django/python should be prefixed with ``docker-compose run web``. ``web`` is the container name for our Django app. For example, to apply your migrations, first, spin up the services using ``up`` command then, 
 
-``docker-compose run web python manage.py migrate``
+``docker-compose exec web python manage.py migrate``
 
 Use ``docker-compose down`` to stop and remove the containers.
 
