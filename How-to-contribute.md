@@ -23,10 +23,12 @@ Now spin up the services using following. Use ``-d`` for detached mode.
 
 ``docker-compose up``
 
-Since our application is containerized and running inside containers all commands of django/python should be prefixed with ``docker-compose run web``. ``web`` is the container name for our Django app. For example, to apply your migrations, first, spin up the services using ``up`` command then, 
+Since our application is containerized and running inside containers all commands of django/python should be prefixed with ``docker-compose run web``. ``web`` is the container name for our Django app. For example, to apply your migrations, first, spin up the services using ``up``/``start`` command then, 
 
 ``docker-compose exec web python manage.py migrate``
 
-Use ``docker-compose down`` to stop and remove the containers.
+Use ``docker-compose stop`` and ``docker-compose start`` to stop and start the containers.
+
+**Note: ``docker-compose down`` will stop and remove the containers which will not help to keep data persistent next time you up the services as new volume will be used by the MySQL service instead of the previous one.**
 
 These instructions are for running the development environment. Use ``docker-compose -f docker-compose.yml -f docker-compose.prod.yml`` instead of just ``docker-compose`` to test production environment.
